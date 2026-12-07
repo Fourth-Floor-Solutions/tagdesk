@@ -1,10 +1,10 @@
-fastapi==0.162.*
-uvicorn[standard]==0.54.*
+fastapi==0.165.*
+uvicorn[standard]==0.55.*
 jinja2==3.1.*
 python-multipart==0.0.*
 itsdangerous==2.*
 authlib==1.9.*
 cryptography==50.*   # encrypting secrets saved in Settings (app/secretbox.py)
-httpx==0.28.*
+httpx==0.29.*
 segno==1.6.*
 pillow==13.*
